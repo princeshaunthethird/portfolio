@@ -145,4 +145,23 @@
 @keyframes lightCycle{0%,100%{background:#e4c66e;box-shadow:0 0 8px #e4c66e}50%{background:#45564b;box-shadow:none}}
 @keyframes bankWindowFloat{50%{transform:rotateX(2deg) rotateY(3deg) translateY(-5px)}}
 @keyframes bankChart{to{filter:brightness(1.55);transform:scaleY(.78);transform-origin:bottom}}
-@media(prefers-reduced-motion:reduce){.drone-radar,.drone-body,.rotor,.drone-hud-line,.wifi-rings,.wifi-rings:before,.wifi-rings:after,.wifi-rings i,.signal-bars i,.wifi-scan-beam,.junction,.route-pulse,.traffic-light i,.bank-window,.bank-bars i,.bank-orbit{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.drone-radar,.drone-body,.rotor,.drone-hud-line,.wifi-rings,.wifi-rings:before,.wifi-rings:after,.wifi-rings i,.signal-bars i,.wifi-scan-beam,.junction,.route-pulse,.traffic-light i,.bank-window,.bank-bars i,.bank-orbit{animation-duration:8s!important;animation-iteration-count:infinite!important;transition-duration:.01ms!important}}
+
+/* Animation reliability pass: keep the four illustrated scenes visibly alive */
+#projectList [data-project="drone"] .drone-radar{animation:droneRadar 9s linear infinite!important}
+#projectList [data-project="drone"] .drone-body{animation:droneFloat 3.2s ease-in-out infinite!important}
+#projectList [data-project="drone"] .rotor{animation:rotorSpin .55s linear infinite!important}
+#projectList [data-project="drone"] .drone-hud-line{animation:hudScan 2.2s ease-in-out infinite!important}
+#projectList [data-project="wifi"] .wifi-rings:before{animation:wifiOrbit 11s linear infinite!important}
+#projectList [data-project="wifi"] .wifi-rings:after{animation:wifiOrbit 7s linear infinite reverse!important}
+#projectList [data-project="wifi"] .wifi-rings i{animation:wifiNode 1.5s ease-in-out infinite alternate!important}
+#projectList [data-project="wifi"] .wifi-scan-beam{animation:wifiSweep 2.5s ease-in-out infinite!important}
+#projectList [data-project="wifi"] .signal-bars i{animation:signalLevel .9s ease-in-out infinite alternate!important}
+#projectList [data-project="traffic"] .junction{animation:junctionPulse 1.6s ease-in-out infinite alternate!important}
+#projectList [data-project="traffic"] .route-pulse{animation:routeTravel 1.8s ease-in-out infinite alternate!important}
+#projectList [data-project="traffic"] .traffic-light i:nth-child(2){animation:lightCycle 2.6s ease-in-out infinite!important}
+#projectList [data-project="banking"] .bank-window{animation:bankWindowFloat 3.2s ease-in-out infinite!important}
+#projectList [data-project="banking"] .bank-bars i{animation:bankChart 1.4s ease-in-out infinite alternate!important}
+#projectList [data-project="banking"] .bank-orbit{left:50%;top:50%;animation:bankOrbit 16s linear infinite!important}
+@keyframes wifiOrbit{from{transform:rotate(0deg) scale(1)}to{transform:rotate(360deg) scale(1)}}
+@keyframes bankOrbit{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
