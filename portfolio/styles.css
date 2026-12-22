@@ -165,3 +165,19 @@
 #projectList [data-project="banking"] .bank-orbit{left:50%;top:50%;animation:bankOrbit 16s linear infinite!important}
 @keyframes wifiOrbit{from{transform:rotate(0deg) scale(1)}to{transform:rotate(360deg) scale(1)}}
 @keyframes bankOrbit{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+
+/* Scale the neural-network illustration to match the other project scenes */
+.projects-grid [data-project="neural"] .visual-neural{min-height:220px;overflow:hidden}
+.projects-grid [data-project="neural"] .visual-neural>strong{left:24px;bottom:24px;font-size:clamp(29px,3.2vw,38px);line-height:.88;letter-spacing:-.07em;max-width:42%;z-index:2}
+.projects-grid [data-project="neural"] .neural-network{inset:48px 34px 38px auto;width:42%;height:125px;opacity:.82;transform:scale(.88);transform-origin:center right;transition:transform .45s ease}
+.projects-grid [data-project="neural"] .neural-network i{width:7px;height:7px;animation:nnNodePulse 1.9s ease-in-out infinite alternate}
+.projects-grid [data-project="neural"] .neural-network i:nth-child(2){animation-delay:.25s}
+.projects-grid [data-project="neural"] .neural-network i:nth-child(3){animation-delay:.5s}
+.projects-grid [data-project="neural"] .neural-network i:nth-child(4){animation-delay:.75s}
+.projects-grid [data-project="neural"] .neural-network i:nth-child(5){animation-delay:1s}
+.projects-grid [data-project="neural"] .neural-network i:nth-child(6){animation-delay:1.25s}
+.projects-grid [data-project="neural"] .neural-network:before,.projects-grid [data-project="neural"] .neural-network:after{transform:scale(.92);animation:nnSignal 3s ease-in-out infinite alternate}
+.projects-grid [data-project="neural"]:hover .neural-network{transform:scale(.96)}
+@keyframes nnNodePulse{from{opacity:.45;box-shadow:0 0 7px rgba(255,255,255,.2)}to{opacity:1;box-shadow:0 0 17px rgba(255,255,255,.75)}}
+@keyframes nnSignal{from{opacity:.35;filter:brightness(.8)}to{opacity:.9;filter:brightness(1.4)}}
+@media(prefers-reduced-motion:reduce){.projects-grid [data-project="neural"] .neural-network i,.projects-grid [data-project="neural"] .neural-network:before,.projects-grid [data-project="neural"] .neural-network:after{animation:none!important}}
