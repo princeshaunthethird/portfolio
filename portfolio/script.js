@@ -154,7 +154,7 @@ form?.addEventListener('submit', async e => {
 });
 
 // Footer year + console helpers
-$('#year').textContent = new Date().getFullYear();
+$('#year').textContent = '2027';
 window.viewProjects = () => $('#projects')?.scrollIntoView({behavior:'smooth'});
 window.contactEngineer = () => $('#contact')?.scrollIntoView({behavior:'smooth'});
 window.getSpecs = () => console.table({Frontend:'HTML + CSS + JavaScript',Responsive:'Yes',ProjectFilters:'Yes',ProjectModals:'Yes',Form:'Formspree'});
