@@ -182,21 +182,20 @@
 @keyframes nnSignal{from{opacity:.35;filter:brightness(.8)}to{opacity:.9;filter:brightness(1.4)}}
 @media(prefers-reduced-motion:reduce){.projects-grid [data-project="neural"] .neural-network i,.projects-grid [data-project="neural"] .neural-network:before,.projects-grid [data-project="neural"] .neural-network:after{animation:none!important}}
 
-/* Keep project 03 artwork panel exactly the same height as project 02 */
+/* Match the NN animation panel to the CV feature panel (220px). */
 .projects-grid > [data-project="neural"] .project-visual.visual-neural{
-  height:310px;
-  min-height:310px;
-  max-height:310px;
-  flex:0 0 310px;
+  height:220px !important;
+  min-height:220px !important;
+  max-height:220px !important;
+  flex:0 0 220px !important;
   align-self:start;
-  box-sizing:border-box;
   overflow:hidden;
 }
 @media(max-width:760px){
   .projects-grid > [data-project="neural"] .project-visual.visual-neural{
-    height:260px;
-    min-height:260px;
-    max-height:260px;
-    flex-basis:260px;
+    height:220px !important;
+    min-height:220px !important;
+    max-height:220px !important;
+    flex-basis:220px !important;
   }
 }
