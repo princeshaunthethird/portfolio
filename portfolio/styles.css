@@ -48,3 +48,46 @@
 @keyframes projectCardArrive{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
 @keyframes robotSpark{0%,100%{transform:scale(1)}50%{transform:scale(1.45);box-shadow:0 0 20px rgba(255,98,41,.55)}}
 @media(prefers-reduced-motion:reduce){.projects-grid .project-card:not(.hidden){animation:none}.project-card,.project-card *,.project-card:before,.project-card:after{transition:none!important;animation:none!important}}
+
+/* Rich animated mini-scenes for projects 06–09 */
+.project-card.compact{min-height:190px;padding:25px 58px 24px 24px;display:flex;align-items:flex-end;gap:16px;border:1px solid rgba(28,31,35,.09);background:linear-gradient(135deg,#fff 0%,#fbf8f4 100%);box-shadow:0 10px 30px rgba(26,24,20,.045);isolation:isolate;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s ease,border-color .4s ease}
+.project-card.compact:hover{transform:translateY(-7px);box-shadow:0 20px 45px rgba(30,27,23,.12);border-color:rgba(235,103,55,.3)}
+.project-card.compact:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 84% 25%,rgba(255,117,67,.11),transparent 36%);opacity:.7;transition:opacity .4s ease}
+.project-card.compact:hover:before{opacity:1}
+.project-card.compact .compact-number{position:absolute;left:18px;top:16px;z-index:3;width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:#f4eee8;color:#a85a3b;font:700 10px "DM Mono",monospace;transition:transform .35s ease,background .35s ease}
+.project-card.compact .compact-copy{position:relative;z-index:2;max-width:76%;padding-top:66px}
+.project-card.compact .project-index{font-size:8px;letter-spacing:.14em;color:#a66a4f}
+.project-card.compact h3{margin:8px 0 6px;font:700 clamp(17px,1.5vw,21px) "Space Grotesk",sans-serif;letter-spacing:-.045em;line-height:1.1;color:#202126}
+.project-card.compact p{margin:0;color:#77777b;font-size:11px;line-height:1.55}
+.project-card.compact .icon-button{position:absolute;right:18px;bottom:18px;z-index:4}
+.compact-art{position:absolute;right:22px;top:14px;width:112px;height:92px;z-index:1;display:grid;place-items:center;pointer-events:none;color:#ed865b;opacity:.92}
+.compact-art:before{content:"";position:absolute;inset:7px;border:1px solid rgba(225,119,79,.22);border-radius:50%;animation:miniOrbit 12s linear infinite}
+.compact-art:after{content:"";position:absolute;width:72px;height:72px;border:1px dashed rgba(225,119,79,.28);border-radius:50%;animation:miniOrbit 18s linear infinite reverse}
+.compact-art b{position:absolute;bottom:0;right:0;color:#b9a79c;font:7px "DM Mono",monospace;letter-spacing:.1em}
+.drone-core{font-size:38px;line-height:1;color:#dc754d;text-shadow:0 0 16px rgba(220,117,77,.2);animation:droneHover 2.6s ease-in-out infinite}
+.drone-art i{position:absolute;width:13px;height:13px;border:2px solid #dc754d;border-radius:50%;background:#fff8f2;box-shadow:0 0 0 4px rgba(220,117,77,.08);animation:rotorSpin 1.4s linear infinite}
+.drone-art i:nth-of-type(1){left:13px;top:14px}.drone-art i:nth-of-type(2){right:13px;top:14px}.drone-art i:nth-of-type(3){left:13px;bottom:14px}.drone-art i:nth-of-type(4){right:13px;bottom:14px}
+.wifi-symbol{font-size:40px;font-weight:800;letter-spacing:-.15em;transform:rotate(-90deg);color:#568e9d;text-shadow:0 0 16px rgba(86,142,157,.25);animation:wifiPulse 1.8s ease-in-out infinite}
+.wifi-art:before{border-color:rgba(86,142,157,.25)}.wifi-art:after{border-color:rgba(86,142,157,.25)}
+.wifi-art i{position:absolute;width:5px;height:5px;border-radius:50%;background:#5d9baa;box-shadow:0 0 8px #5d9baa;animation:signalDot 1.8s ease-in-out infinite}
+.wifi-art i:nth-of-type(1){left:14px;top:24px}.wifi-art i:nth-of-type(2){right:16px;top:30px;animation-delay:.5s}.wifi-art i:nth-of-type(3){left:30px;bottom:15px;animation-delay:1s}
+.traffic-route{position:absolute;width:76px;height:48px;border:2px solid transparent;border-top-color:#6c9a81;border-right-color:#6c9a81;border-radius:50%;transform:rotate(28deg);animation:routeFlow 2.8s ease-in-out infinite}
+.traffic-art:before,.traffic-art:after{border-color:rgba(108,154,129,.26)}
+.traffic-art i{position:absolute;width:9px;height:9px;border-radius:50%;background:#6c9a81;box-shadow:0 0 0 4px rgba(108,154,129,.12);animation:trafficNode 2.2s ease-in-out infinite}
+.traffic-art i:nth-of-type(1){left:17px;top:23px}.traffic-art i:nth-of-type(2){right:19px;top:27px;animation-delay:.7s}.traffic-art i:nth-of-type(3){left:53px;bottom:15px;animation-delay:1.4s}
+.banking-screen{width:52px;height:60px;display:grid;place-content:center;text-align:center;border:1px solid rgba(113,117,163,.4);border-radius:8px;background:linear-gradient(145deg,#252b48,#41466a);color:#f6d9a4;font:700 26px "Space Grotesk";box-shadow:0 9px 22px rgba(44,48,81,.2);animation:bankFloat 3s ease-in-out infinite}
+.banking-screen small{font:6px "DM Mono",monospace;letter-spacing:.12em;color:#b9c6e5}
+.banking-art:before,.banking-art:after{border-color:rgba(113,117,163,.24)}
+.banking-art i{position:absolute;width:5px;height:5px;border-radius:50%;background:#a6b0d8;box-shadow:0 0 8px #a6b0d8;animation:bankSpark 1.8s infinite alternate}
+.banking-art i:nth-of-type(1){left:16px;top:22px}.banking-art i:nth-of-type(2){right:13px;bottom:22px;animation-delay:.8s}
+@keyframes miniOrbit{to{transform:rotate(360deg)}}
+@keyframes droneHover{50%{transform:translateY(-5px) rotate(7deg)}}
+@keyframes rotorSpin{to{transform:rotate(360deg);box-shadow:0 0 0 6px rgba(220,117,77,.06)}}
+@keyframes wifiPulse{0%,100%{opacity:.7;transform:rotate(-90deg) scale(.94)}50%{opacity:1;transform:rotate(-90deg) scale(1.08)}}
+@keyframes signalDot{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.4)}}
+@keyframes routeFlow{50%{transform:rotate(28deg) translate(4px,-3px);filter:drop-shadow(0 0 5px rgba(108,154,129,.6))}}
+@keyframes trafficNode{50%{transform:scale(1.5);box-shadow:0 0 0 7px rgba(108,154,129,.05)}}
+@keyframes bankFloat{50%{transform:translateY(-4px) rotate(2deg)}}
+@keyframes bankSpark{to{opacity:.25;transform:scale(.6)}}
+@media(max-width:760px){.project-card.compact{min-height:178px}.compact-art{right:10px;opacity:.58}.project-card.compact .compact-copy{max-width:82%}}
+@media(prefers-reduced-motion:reduce){.compact-art,.compact-art *{animation:none!important}}
