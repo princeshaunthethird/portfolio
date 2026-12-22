@@ -181,3 +181,22 @@
 @keyframes nnNodePulse{from{opacity:.45;box-shadow:0 0 7px rgba(255,255,255,.2)}to{opacity:1;box-shadow:0 0 17px rgba(255,255,255,.75)}}
 @keyframes nnSignal{from{opacity:.35;filter:brightness(.8)}to{opacity:.9;filter:brightness(1.4)}}
 @media(prefers-reduced-motion:reduce){.projects-grid [data-project="neural"] .neural-network i,.projects-grid [data-project="neural"] .neural-network:before,.projects-grid [data-project="neural"] .neural-network:after{animation:none!important}}
+
+/* Keep project 03 artwork panel exactly the same height as project 02 */
+.projects-grid > [data-project="neural"] .project-visual.visual-neural{
+  height:310px;
+  min-height:310px;
+  max-height:310px;
+  flex:0 0 310px;
+  align-self:start;
+  box-sizing:border-box;
+  overflow:hidden;
+}
+@media(max-width:760px){
+  .projects-grid > [data-project="neural"] .project-visual.visual-neural{
+    height:260px;
+    min-height:260px;
+    max-height:260px;
+    flex-basis:260px;
+  }
+}
