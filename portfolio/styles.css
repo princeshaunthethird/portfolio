@@ -199,3 +199,9 @@
     flex-basis:220px !important;
   }
 }
+
+/* GitHub repository links on every project card */
+.github-project-link{display:inline-flex;align-items:center;gap:3px;margin-left:16px;text-decoration:none;color:#77777d;transition:color .2s ease}
+.github-project-link:hover{color:var(--orange)}
+.github-project-link span{color:var(--orange);margin-left:2px}
+@media(max-width:560px){.github-project-link{margin-left:0;display:flex;width:max-content;margin-top:10px}}
